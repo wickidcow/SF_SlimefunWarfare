@@ -61,6 +61,7 @@ public class SlimefunWarfare extends AbstractAddon implements Listener {
     @Override
     public void enable() {
         instance = this;
+        getLogger().info("✦ 🛡 Loading SlimefunWarfare... ✦ | Original SlimefunWarfare by Seggan | Maintained by wickidcow");
 
         // InfinityLib is shaded into the final JAR. No GuizhanLibPlugin runtime dependency is required.
         new Metrics(this, 9227);
